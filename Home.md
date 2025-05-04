@@ -1,1 +1,1 @@
-Welcome to the obse64 wiki!
+This is a technical wiki not intended for end users. Do not post questions or requests here.
