@@ -1,0 +1,1 @@
+From the RICH header, 1996 objects were built with compiler ID 01057CCC. This translates to build ID 31948, AKA Visual Studio 17.4.14 LTSC.
